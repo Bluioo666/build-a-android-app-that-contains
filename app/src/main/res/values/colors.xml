@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ag_bg_base">#121317</color>
+    <color name="ag_surface">#1A1C22</color>
+    <color name="ag_primary">#537FC4</color>
+</resources>

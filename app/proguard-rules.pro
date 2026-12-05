@@ -1,0 +1,1 @@
+-keep class com.antigravity.terminal.pty.NativePty { *; }
