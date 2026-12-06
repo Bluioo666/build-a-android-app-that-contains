@@ -16,6 +16,18 @@
       "created_at": "2026-12-05T06:48:39.724Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "bd1caac1-e365-4d11-b30d-9b2911fc1966",
+      "role": "user",
+      "content": "git stash",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-06T08:28:27.180Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
